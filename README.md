@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GrammarHub — Grammar Study Website
 
 A responsive grammar study site built with **React 19 + Vite** (no other runtime
@@ -83,3 +84,6 @@ src/
 - Auth is a **demo**: passwords are stored in plain text in the browser. Replace
   `src/lib/auth.js` with a real backend before deploying.
 
+=======
+# learning-grammer
+>>>>>>> b4fb431d139f3af3aa3fa1a6e163bfcbab95dc00
